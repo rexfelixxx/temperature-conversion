@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/rex/Coding/c/temperature-conversion/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

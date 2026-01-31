@@ -1,0 +1,3 @@
+/home/rex/Coding/c/temperature-conversion/build/CMakeFiles/temp_converter.dir
+/home/rex/Coding/c/temperature-conversion/build/CMakeFiles/edit_cache.dir
+/home/rex/Coding/c/temperature-conversion/build/CMakeFiles/rebuild_cache.dir

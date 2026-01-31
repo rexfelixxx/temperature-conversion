@@ -1,0 +1,1 @@
+clang -Wl,--dependency-file=CMakeFiles/temp_converter.dir/link.d CMakeFiles/temp_converter.dir/main.c.o -o temp_converter
